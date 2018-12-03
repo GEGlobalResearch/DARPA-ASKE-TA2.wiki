@@ -6,8 +6,8 @@ The goal of the project is to demonstrate and develop a proof-of-concept system 
 
 1. [Approach](https://github.com/GEGlobalResearch/DARPA-ASKE-TA2/wiki/Approach)
 2. [Architecture](https://github.com/GEGlobalResearch/DARPA-ASKE-TA2/wiki/Architecture)
-3. Knowledge Representation
-4. Query Language and Translation into Executable Models
-5. Dynamic Bayesian Network Execution Framework
-6. Model Output and Explanation
+3. [Knowledge Representation](https://github.com/GEGlobalResearch/DARPA-ASKE-TA2/wiki/Knowledge-Representation)
+4. [Query Language and Translation into Executable Models](https://github.com/GEGlobalResearch/DARPA-ASKE-TA2/wiki/Query-Language-and-Translation-into-Executable-Models)
+5. [Dynamic Bayesian Network Execution Framework](https://github.com/GEGlobalResearch/DARPA-ASKE-TA2/wiki/Dynamic-Bayesian-Network-Execution-Framework)
+6. [Model Output and Explanation](https://github.com/GEGlobalResearch/DARPA-ASKE-TA2/wiki/Model-Output-and-Explanation)
 7. 
