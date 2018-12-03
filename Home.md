@@ -1,1 +1,7 @@
 Welcome to the DARPA-ASKE-TA2 wiki!
+
+This is the repository for GE Global Research ASKE TA2 project "Knowledge-driven Automated model Execution, ExplanationS, and Hypothesis generation (KApEESH)". The project is part of DARPA AIE program and is funded under under Agreement No. HR00111990007. For any questions, contact [Alfredo Gabaldon](mailto:alfredo.gabaldon@ge.com).
+
+Repository content:
+
+* [Milestone M1 Report](https://github.com/GEGlobalResearch/DARPA-ASKE-TA2/wiki/Milestone-M1-Report)
