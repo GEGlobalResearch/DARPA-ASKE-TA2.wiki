@@ -4,7 +4,7 @@ The project is part of DARPA AIE program and is funded under under Agreement No.
 
 The goal of the project is to demonstrate and develop a proof-of-concept system that (1) automatically translates queries into executable scientific models (2) executes models over a sophisticated Dynamic Bayesian Network (DBN) framework capable of solving diverse inference problems (3) uses context knowledge graphs to interpret the output of model execution and generate explanations (4) generates and explores a knowledge-induced hypothesis space.
 
-1. Approach
+1. [Approach](https://github.com/GEGlobalResearch/DARPA-ASKE-TA2/wiki/Approach)
 2. Architecture
 3. Knowledge Representation
 4. Query Language and Translation into Executable Models
