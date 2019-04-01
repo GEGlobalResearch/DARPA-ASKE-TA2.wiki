@@ -5,4 +5,4 @@ This is the repository for GE Global Research ASKE TA2 project "Knowledge-driven
 Repository content:
 
 * [Milestone M1 Report](https://github.com/GEGlobalResearch/DARPA-ASKE-TA2/wiki/Milestone-M1-Report)
-* [Milestone M3 Report](https://github.com/GEGlobalResearch/DARPA-ASKE-TA2/blob/master/Reports/ASKE%20TA2%20KApEESH%20M3%20Report.pdf)(PDF)
+* [Milestone M3 Report](https://github.com/GEGlobalResearch/DARPA-ASKE-TA2/blob/master/Reports/ASKE%20TA2%20KApEESH%20M3%20Report.pdf)(pdf)
