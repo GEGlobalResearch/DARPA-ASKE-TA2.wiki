@@ -3,7 +3,7 @@ The Milestone 5 report describes a number of demos illustrating some of the capa
 * [Accessing the demo environment on AWS.] ()
 * [Prognostic queries demo.](https://github.com/GEGlobalResearch/DARPA-ASKE-TA2/blob/dev/Reports/M5/Demo-prognostics.pdf) 
 * Calibration queries demo.
-* Deeper interaction example demo.
+* [Further interaction example demo.](https://github.com/GEGlobalResearch/DARPA-ASKE-TA2/blob/dev/Reports/M5/Demo-interaction.pdf)
 * Hypotheses generation from a dataset.
 * What has been accomplished and next steps.
 
