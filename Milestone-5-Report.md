@@ -1,7 +1,7 @@
 The Milestone 5 report describes a number of demos illustrating some of the capabilities that have been implemented by the GE ASKE TA2 team.
 
 * [Accessing the demo environment on AWS.] ()
-* Prognostic queries demo.
+* [Prognostic queries demo.](https://github.com/GEGlobalResearch/DARPA-ASKE-TA2/blob/dev/Reports/M5/Demo-prognostics.pdf) 
 * Calibration queries demo.
 * Deeper interaction example demo.
 * Hypotheses generation from a dataset.
