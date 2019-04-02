@@ -5,9 +5,12 @@ In addition to presenting the results of the model execution to the user on the 
 Currently the system handles Prognostic, Calibration, and Hypothesis generation for datasets. We have also added ad-hoc queries that let the user interactively retrieve the set of equations used in an assembled model during a dialog interaction and a query to retrieve all available equations that compute a given variable type. Although these are ad-hoc queries, we added them to show that such information about the query, the generated models, and results is available in the knowledge graph after executing the queries and hint at the potential use of this information to provide more elaborate explanations of the models and the results as we further develop the system.
 
 The current prototype makes a fairly large number of simplifying assumptions: 
+* We are mostly focused on "what is Y1,...,Yn when X1=v1,...,Xm=vm" queries for assembling and executing scientific models, and on domain knowledge for the same purpose. Exploring and demonstrating the use of additional general domain knowledge and queries together with what-when queries and model execution remains to be done. Currently, the user can pose simple follow-up queries such as "what is StaticTemperature" but the answers provided are still limited. 
 * It assumes that input and output semantic types (variable types) are explicitly defined for each equation.
-* It does not deal with variable units either in description nor in computation.
+* It assumes that equations use consistent argument names for the inputs. For example, all equations that have Altitude as input define it as having argName "altitude".
+* It does not deal with variable units either in computation. (In terms of representation, units are already incorporated to a large degree in SADL). 
 * For hypothesis generation, it assumes there is at most one output variable in the dataset.
-* Also for hypothesis, if a model that includes all variables in the dataset is not found, it doesn't attempt to do anything else.
+* Also for hypothesis, if a model is not found, the system doesn't attempt to do anything else.
+* The visualization of models works fine for small models, but for models with a large number of variables and equations it will be unwieldy. It is also fairly rudimentary. We need to develop better visualizations that let the user zoom in/out, collapse nodes, search for elements in the visualization, etc.
 
 Our next steps will be to remove these assumptions and implement the additional features.
