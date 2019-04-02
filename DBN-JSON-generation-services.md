@@ -39,6 +39,8 @@ This service takes as input the tabular JSON response from the previous service 
 ***
 
 The main tenets guiding the design and development of this service were flexibility and portability:
-•	We wanted the low-level (framework-specific) model specification generation to be its own standalone entity, and not be baked into the knowledge services. This way, the knowledge services can stay agnostic of the underlying model execution framework. If the DBN model execution were to be modified and entirely replaced in the future, this service layer would abstract away a lot of the changes to cause minimal disruption to the knowledge services layer.
-•	As both the upstream knowledge and downstream model execution services were rapidly evolving over the course phase-1, we wanted to design the services in such a manner that would be flexible enough to keep up with these frequent updates. In hindsight, our design decision to have a flexible tabular json as an intermediate format helped us better keep up with changes to the primary services.
+
+* We wanted the low-level (framework-specific) model specification generation to be its own standalone entity, and not be baked into the knowledge services. This way, the knowledge services can stay agnostic of the underlying model execution framework. If the DBN model execution were to be modified and entirely replaced in the future, this service layer would abstract away a lot of the changes to cause minimal disruption to the knowledge services layer.
+
+* As both the upstream knowledge and downstream model execution services were rapidly evolving over the course of Phase 1, we wanted to design the services in such a manner that would be flexible enough to keep up with these frequent updates. In hindsight, our design decision to have a flexible tabular json as an intermediate format helped us better keep up with changes to the primary services.
 
