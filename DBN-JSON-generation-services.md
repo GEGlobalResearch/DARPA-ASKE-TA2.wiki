@@ -5,12 +5,17 @@ The JSON generation service is a key component that enables the management of mo
 The JSON generation service has been implemented using Java and SpringBoot framework. Minimum requirements for running this service include Java 1.8+ and SpringBoot 2.x (with embedded Tomcat).
 
 To install and start up these services oneself, please do the following:
+
 •	Compilation
+
 $ cd /path/to/DARPA-ASKE-TA2/ModelExecutionManager/dbnSpecGenerator
+
 $ mvn clean install
 
 •	Starting up the service:
+
 $ export JAR=/path/to/DARPA-ASKE-TA2/ModelExecutionManager/dbnSpecGenerator/target/dbnSpecGenerator-1.0-SNAPSHOT.jar
+
 $ java -jar $JAR --server.port=<PORT NUMBER>
 
 On the AWS EC2 instance, these JSON generation services have already been started and currently run on port 46000, and can be accessed at: http://localhost:46000/swagger-ui.html
