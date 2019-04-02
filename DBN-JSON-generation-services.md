@@ -1,6 +1,8 @@
 The JSON generation service is a key component that enables the management of model execution by an execution framework (such as DBN) within the KApEESH architecture. While these services are not directly visible to the end-user (i.e, you would not interface with these directly, the knowledge services invoke them on behalf of the user), they act as the glue between the upstream knowledge services and the downstream model execution services, and is responsible for bi-directional exchange of information between the two:
-•	High-level specifications of the scientific knowledge (such as models and equations) derived by the knowledge services to fulfill a user query, and the user-intent (e.g., prognosis, calibration, hypothesis) are translated into low-level specifications that the DBN execution service can understand and act upon.
-•	This service also provides the knowledge services some minor additional context within which to interpret the results from the DBN model execution service.
+
+* High-level specifications of the scientific knowledge (such as models and equations) derived by the knowledge services to fulfill a user query, and the user-intent (e.g., prognosis, calibration, hypothesis) are translated into low-level specifications that the DBN execution service can understand and act upon.
+
+* This service also provides the knowledge services some minor additional context within which to interpret the results from the DBN model execution service.
 
 ***
 
@@ -8,13 +10,14 @@ The JSON generation service has been implemented using Java and SpringBoot frame
 
 To install and start up these services oneself, please do the following:
 
-•	Compilation
+* Compilation
 
 $ cd /path/to/DARPA-ASKE-TA2/ModelExecutionManager/dbnSpecGenerator
 
 $ mvn clean install
 
-•	Starting up the service:
+
+* Starting up the service:
 
 $ export JAR=/path/to/DARPA-ASKE-TA2/ModelExecutionManager/dbnSpecGenerator/target/dbnSpecGenerator-1.0-SNAPSHOT.jar
 
@@ -27,10 +30,10 @@ On the AWS EC2 instance, these JSON generation services have already been starte
 
 There are two main REST endpoints of interest:
 
-•	/dbn/SADLResultSetToJson: 
+* /dbn/SADLResultSetToJson: 
 This service takes as input the nodes and equations determined by the knowledge services, along with the user intent and any observational data that the user may provide. The response is a JSON object that encapsulates all this varied information using a convenient tabular form. 
 
-•	/dbn/jsonGenerator:
+* /dbn/jsonGenerator:
 This service takes as input the tabular JSON response from the previous service and generates the precise specification needed to run the model within the DBN execution framework. The response is a JSON specification that can be directly fed to the DBN model execution service.
 
 ***
