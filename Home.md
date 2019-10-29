@@ -5,4 +5,4 @@ This is the repository for GE Global Research ASKE TA2 project "Knowledge-driven
 Repository content:
 
 * [Installation Instructions](https://github.com/GEGlobalResearch/DARPA-ASKE-TA2/wiki/Installation-Instructions)
-* [Documentation] (https://github.com/GEGlobalResearch/DARPA-ASKE-TA2/wiki/Documentation)
+* [Documentation](https://github.com/GEGlobalResearch/DARPA-ASKE-TA2/wiki/Documentation)
