@@ -13,7 +13,7 @@ This page describes how to install all the system components.
 ### DBN Specification Generation Services and DBN Execution Service
 1. Clone the git repository at: https://github.com/GEGlobalResearch/DARPA-ASKE-TA2
 2. cd into the directory ASKE-Service
-3. Open the file env.sh in an editor of your choice and suitably modify the following configuration settings:
+3. Open the file ``env.sh`` in an editor of your choice and suitably modify the following configuration settings:
 
    a.	DBN_PORT: The port on the host machine at which DBN service can be accessed. Also the port at which DBN service runs within its Docker container. Default value: 5050
 
