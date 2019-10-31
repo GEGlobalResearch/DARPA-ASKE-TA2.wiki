@@ -41,7 +41,7 @@ https://github.com/crapo/sadlos2/releases/tag/Answer-0.7
 https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/releases/tag/Answer-0.7
 Follow the procedure used to install SADL in Step 2.
 4.	From the “Window” menu (“Eclipse” on MacOS), select “Preferences”.
-5.	On the LHS of the popup, select “Dialog” and modify the URLs of the various services as necessary. If running the services locally on your machine, the default values should work. Make sure the “Use DBN” option is checked.
+5.	On the LHS of the popup, select “Dialog” and modify the URLs of the various services as necessary. If running the services locally on your machine, the default values should work, but make sure the port numbers are the same as those specified in the ``env.sh`` file used to start the docker services. Make sure the “Use DBN” option is checked.
 6.	Also in Preferences, select “SADL”, under “Translation Settings”, check “Use indefinite and definite articles in validation and translation” and under “Type Checking Settings” make sure the last two options are checked: “Property range specification required” and “Type checking issues as warning only”.
 7.	The Eclipse interface requires an environment variable GraphVizPath set equal to the path to the bin directory of Graphviz. On Windows, it can be set in the standard way. On MacOS, it is necessary to open a Terminal and execute the command: 
 ``launchctl setenv GraphVizPath <graphviz path>/bin``
@@ -49,6 +49,7 @@ so that all apps (in particular Eclipse) can access it. This must be done before
 
 ### Semantic Models and Assumption Checking Module
 These steps create a sample project that includes semantic models from the Hypersonics domain, the assumption checking module, and a sample dialog file (demo.dialog).
-1.	Open Eclipse and under the File menu select “Import…”. 
-2.	In the popup, under “General” select “Existing Projects into Workspace” and click on “Next >”. 
-3.	Check “Select archive file” and browse to the folder “Sample-Projects” in the git repo https://github.com/GEGlobalResearch/DARPA-ASKE-TA2 (cloned earlier). Select the file ASKE.zip.
+1. Open Eclipse and under the File menu select “Import…”. 
+2. In the popup, under “General” select “Existing Projects into Workspace” and click on “Next >”. 
+3. Check “Select archive file” and browse to the folder “Sample-Projects” in the git repo https://github.com/GEGlobalResearch/DARPA-ASKE-TA2 (cloned earlier). Select the file ASKE.zip.
+4. At this point you can open the file ``demo.dialog`` and try some of the queries by uncommenting them.
