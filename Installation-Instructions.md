@@ -21,7 +21,8 @@ This page describes how to install all the system components.
 
    c.	FS_PATH: The full path to a local directory that will contain files (e.g., Python scripts containing ‘external equations’) that need to be accessed by the DBN service.
 4.	Bring up the services by executing the run.sh script: ``./run.sh`` (On Windows, this requires Cygwin or Git bash and the first line of run.sh and env.sh may need to be edited if the shell is in a location different from ``/bin/bash``).  
-This will pull the corresponding Docker images from Docker Hub, and instantiate DBN service and the json generation services within their respective Docker containers.  
+This will pull the corresponding Docker images from Docker Hub, and instantiate DBN service and the json generation services within their respective Docker containers.
+5. The script ``stop.sh`` can be used to shut down the services and ``status.sh`` for checking their status.  
 
 ### Eclipse Dialog Interface
 1. Download and install Eclipse for Java Developers, version 2018-12 or later, available from: https://www.eclipse.org/downloads/packages/
