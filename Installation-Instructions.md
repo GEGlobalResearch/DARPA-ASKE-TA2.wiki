@@ -12,6 +12,8 @@ This page describes how to install all the system components.
 
 ### Computational Graph Execution Services and Execution Request Services
 There are two alternatives for model execution service: K-CHAIN and DBN. 
+
+If using K-CHAIN:
 1. Install K-CHAIN by following the instructions at https://
 2. Install the Execution Request Service for K-CHAIN by following the instructions at https://github.com/GEGlobalResearch/DARPA-ASKE-TA2/wiki/Model-Execution-Request-Service-for-K-CHAIN .
 
