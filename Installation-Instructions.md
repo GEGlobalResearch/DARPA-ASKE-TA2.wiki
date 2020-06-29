@@ -6,11 +6,14 @@ This page describes how to install all the system components.
 * Graphviz
 
 ## Component Installation
-### SWI-Prolog
+### SWI-Prolog (Only needed if assumption checking is enabled)
 1. Download SWI-Prolog from https://www.swi-prolog.org/download/stable and install it on your machine.
 2. Add the path to the bin directory to the system path (Windows only).
 
 ### DBN Specification Generation Services and DBN Execution Service
+There are two alternatives for model execution service: K-CHAIN and DBN. 
+Instructions for installing K-CHAIN are available here
+
 1. Clone the git repository at: https://github.com/GEGlobalResearch/DARPA-ASKE-TA2
 2. cd into the directory ASKE-Service
 3. Open the file ``env.sh`` in an editor of your choice and suitably modify the following configuration settings:
